@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.20)
+project(search LANGUAGES CXX)
+add_executable(search main.cpp)
+target_compile_features(search PRIVATE cxx_std_20)
+target_include_directories(search PRIVATE build/include)
+set_target_properties(search PROPERTIES RUNTIME_OUTPUT_DIRECTORY_RELEASE "${CMAKE_SOURCE_DIR}/build")
+target_compile_options(search PRIVATE /O2 /arch:AVX2 /EHsc)
+add_custom_command(TARGET search PRE_LINK
+    COMMAND "${CMAKE_AR}" /def:"${CMAKE_SOURCE_DIR}/runtime.def" /machine:x64 /out:runtime.lib)
+target_link_libraries(search PRIVATE "${CMAKE_BINARY_DIR}/runtime.lib")

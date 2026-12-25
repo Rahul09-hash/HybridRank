@@ -1,0 +1,14 @@
+run/
+build/
+.venv/
+__pycache__/
+data/
+*.pyc
+results/amazon/
+results/marco/
+results/marco_sample/failures.csv
+results/criteo/
+*.jsonl*
+*.parquet
+*.csv.gz
+*.tsv

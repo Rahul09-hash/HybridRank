@@ -1,0 +1,18 @@
+{
+  "groups": 369,
+  "dropped": 0,
+  "pairs": 36900,
+  "parity_error": 1.8592704398301407e-07,
+  "validation_ndcg": 1.0,
+  "trees": 30,
+  "depth": 4,
+  "passages": 480,
+  "vector_bytes": 737280,
+  "graph_bytes": 808400,
+  "matched_random_queries": 1000,
+  "settings": [
+    "16",
+    "60",
+    "0.5"
+  ]
+}
